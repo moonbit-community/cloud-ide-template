@@ -1,6 +1,12 @@
 {
-    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-    "features": {
-        "./moonbit": {}
+    "name": "MoonBit",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "remoteUser": "vscode",
+    "customizations": {
+        "vscode": {
+            "extensions": ["moonbit.moonbit-lang"]
+        }
     }
 }
