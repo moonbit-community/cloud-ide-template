@@ -1,0 +1,13 @@
+// Generated file, DON'T EDIT IT
+package "hello"
+
+// Values
+pub fn hello() -> String
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

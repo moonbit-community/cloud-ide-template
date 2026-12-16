@@ -1,14 +1,12 @@
-# MoonBit云IDE开发模板程序
+# MoonBit 云 IDE 模板
 
-这是为MoonBit在云IDE开发准备的模板。目前支持[腾讯云](https://coding.net)、[Gitpod](https://gitpod.io)、[Github Codespace](https://github.dev)。克隆后无需再手动安装MoonBit二进制文件，可直接使用。
+[安装 MoonBit](https://www.moonbitlang.com/download) 后，在项目根目录运行：
 
-使用时直接克隆本仓库，在选定的云IDE环境下打开仓库进行编辑即可。MoonBit插件仍需手动安装，可在“扩展”面板的推荐栏目下找到。
+```sh
+moon run cmd/main  # Hello, world!
+moon test
+```
 
-## 使用说明
+示例代码在 [hello.mbt](hello.mbt)，测试在 [hello_test.mbt](hello_test.mbt)。
 
-- `moon check` 检查项目
-- `moon build` 构建项目
-- `moon test` 测试项目
-- `moon clean` 清理项目
-
-详细内容请参考[MoonBit构建系统教程](https://www.moonbitlang.cn/docs/build-system-tutorial/)
+[云 IDE 配置](dev/README.md)涵盖 VS Code Dev Containers、GitHub Codespaces、Gitpod 和腾讯云 CODING，尚未在这些环境中实测。
