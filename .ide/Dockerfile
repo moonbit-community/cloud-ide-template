@@ -1,4 +1,4 @@
-# 腾讯云 CODING 的 code-server 开发环境
+# code-server development environment for Tencent Cloud CODING
 FROM node:24-bookworm
 
 ENV LANG=C.UTF-8

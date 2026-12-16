@@ -1,10 +1,13 @@
-# 云 IDE 配置
+# Cloud IDE setup
 
-以下配置尚未在对应环境中实测。构建镜像时需要联网下载 [MoonBit 安装脚本](https://cli.moonbitlang.com/install/unix.sh)和工具链。
+These configurations have not yet been tested in their respective environments.
+Building the images requires network access to download the [MoonBit installer](https://cli.moonbitlang.com/install/unix.sh) and toolchain.
 
-- **GitHub Codespaces**：在仓库的 **Code → Codespaces** 中创建工作区。
-- **VS Code Dev Containers**：打开项目目录，执行 **Dev Containers: Reopen in Container**。两者共用 [Dev Container 配置](../.devcontainer/devcontainer.json)。
-- **Gitpod**：[工作区配置](../.gitpod.yml)指定了 [Gitpod 镜像](../.ide/gitpod.Dockerfile)。
-- **腾讯云 CODING**：使用 [开发镜像配置](../.ide/Dockerfile)构建包含 code-server 和 MoonBit 的镜像。
+- **GitHub Codespaces**: Select **Code → Codespaces** on GitHub and create a codespace.
+- **VS Code Dev Containers**: Open the project and run **Dev Containers: Reopen in Container**.
+- **Gitpod**: The [workspace configuration](../.gitpod.yml) selects the [Gitpod image](../.ide/gitpod.Dockerfile).
+- **Tencent Cloud CODING**: The [development image](../.ide/Dockerfile) includes code-server and MoonBit.
 
-进入工作区后，用 `moon version --all` 检查工具链，再按照[项目说明](../README.md)运行示例。
+Codespaces and Dev Containers share a [configuration](../.devcontainer/devcontainer.json) that uses the [local MoonBit Feature](../.devcontainer/moonbit) to install the toolchain for the development user.
+
+Once the workspace opens, run `moon version --all`, then [run the example](../README.md).
