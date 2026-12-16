@@ -1,12 +1,12 @@
-# MoonBit 云 IDE 模板
+# MoonBit Cloud IDE Template
 
-[安装 MoonBit](https://www.moonbitlang.com/download) 后，在项目根目录运行：
+[Install MoonBit](https://www.moonbitlang.com/download), then run these commands from the project root:
 
 ```sh
 moon run cmd/main  # Hello, world!
 moon test
 ```
 
-示例代码在 [hello.mbt](hello.mbt)，测试在 [hello_test.mbt](hello_test.mbt)。
+Edit the [greeting](hello.mbt) and its [test](hello_test.mbt) to get started.
 
-[云 IDE 配置](dev/README.md)涵盖 VS Code Dev Containers、GitHub Codespaces、Gitpod 和腾讯云 CODING，尚未在这些环境中实测。
+The example has been tested locally. The [cloud IDE and container configurations](dev/README.md) have not yet been tested.

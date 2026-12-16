@@ -1,9 +1,13 @@
 {
     "name": "MoonBit",
-    "build": {
-        "dockerfile": "Dockerfile"
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+    "features": {
+        "./moonbit": {}
     },
     "remoteUser": "vscode",
+    "remoteEnv": {
+        "PATH": "/home/vscode/.moon/bin:${containerEnv:PATH}"
+    },
     "customizations": {
         "vscode": {
             "extensions": ["moonbit.moonbit-lang"]
